@@ -1,4 +1,3 @@
-
 export const CATEGORIES = [
   'All',
   'Documentary',
@@ -33,15 +32,15 @@ export const INITIAL_PROJECTS = [
   {
     id: 'p2',
     title: 'Cold Murder',
-    category: 'Documentary',
-    thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759031/Project9.jpeg',
-    videoUrl: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759031/Project9.mp4',
-    duration: '00:07',
-    description: 'Documentary series edit. Features Ted Bunty.',
+    category: '3D Design',
+    thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1796013865/Battleship.jpeg',
+    videoUrl: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1796013865/Battleship.mp4',
+    duration: '00:30',
+    description: 'A sequence of ocean arena',
     client: 'Self-Initiated',
     year: '2024',
     tools: ['DaVinci Resolve', 'Premiere Pro', 'After Effects'],
-    tags: ['Murder Documentary', 'Sound Design', 'Narrative'],
+    tags: ['Documentary', '3D Design', 'Narrative'],
     featured: true,
     published: true,
     views: '31.8k',
@@ -53,6 +52,48 @@ export const INITIAL_PROJECTS = [
   },
   {
     id: 'p3',
+    title: 'Battleship_broken',
+    category: 'Documentary',
+    thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1795760463/modi2.jpeg',
+    videoUrl: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1795760463/modi2.mp4',
+    duration: '0.06',
+    description: 'A sample sequence',
+    client: 'Self-Initiated',
+    year: '2023',
+    tools: ['Premiere Pro', 'After Effects', 'Blender'],
+    tags: ['Cultural Essay'],
+    featured: true,
+    published: true,
+    views: '58.4k',
+    fileSize: '36.05 MB',
+    codec: 'ProRes 4444 XQ',
+    fps: '24.0 fps',
+    audio: 'Stereo Uncompressed',
+    reviewNotes: []
+  },
+  {
+    id: 'p4',
+    title: 'Modi',
+    category: 'Documentary',
+    thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1795760463/modi2.jpeg',
+    videoUrl: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1795760463/modi2.mp4',
+    duration: '0.06',
+    description: 'A sample sequence',
+    client: 'Self-Initiated',
+    year: '2023',
+    tools: ['Premiere Pro', 'After Effects', 'Blender'],
+    tags: ['Cultural Essay'],
+    featured: true,
+    published: true,
+    views: '58.4k',
+    fileSize: '36.05 MB',
+    codec: 'ProRes 4444 XQ',
+    fps: '24.0 fps',
+    audio: 'Stereo Uncompressed',
+    reviewNotes: []
+  },
+  {
+    id: 'p5',
     title: 'Conspiracy on 9/11',
     category: 'Documentary',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759383/Project6.jpeg',
@@ -73,7 +114,7 @@ export const INITIAL_PROJECTS = [
     reviewNotes: []
   },
   {
-    id: 'p4',
+    id: 'p6',
     title: 'Michael Joe Jackson Trials',
     category: 'Experiments',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759382/Project12.jpeg',
@@ -94,7 +135,7 @@ export const INITIAL_PROJECTS = [
     reviewNotes: []
   },
   {
-    id: 'p5',
+    id: 'p7',
     title: 'The MidTerm election',
     category: 'Explainers',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1794466467/midterm.jpeg',
@@ -115,7 +156,7 @@ export const INITIAL_PROJECTS = [
     reviewNotes: []
   },
   {
-    id: 'p6',
+    id: 'p8',
     title: 'Famous Indian occult case',
     category: 'Video Editing',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759239/project2.jpeg',
@@ -136,7 +177,29 @@ export const INITIAL_PROJECTS = [
     reviewNotes: []
   },
   {
-    id: 'p7',
+    id: 'p9',
+    title: 'The war ends',
+    category: '3d design',
+    thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1795760487/aircraftanmation1.jpeg',
+    videoUrl: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1795760487/aircraftanmation1.mp4',
+    duration: '00:06',
+    description: 'A short sequence of a plane.',
+    client: 'Self-Initiated',
+    year: '2024',
+    tools: ['Premier Pro',  'After Effects'],
+    tags: ['Title Sequence', 'Anamorphic', 'Raw'],
+    featured: false,
+    published: true,
+    views: '15.2k',
+    fileSize: ' 4.26 MB',
+    codec: 'DNxHR HQX',
+    fps: '25.0 fps',
+    audio: 'Mute',
+    reviewNotes: []
+  }
+,
+  {
+    id: 'p10',
     title: 'The Azad Hind Fauz',
     category: 'Experiments',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793758732/Ina.jpeg',
@@ -158,7 +221,7 @@ export const INITIAL_PROJECTS = [
   }
 ,
   {
-    id: 'p8',
+    id: 'p11',
     title: 'Indian Problems',
     category: '3D Design',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759493/Project1.jpeg',
@@ -179,8 +242,30 @@ export const INITIAL_PROJECTS = [
     reviewNotes: []
   }
   ,
+    {
+    id: 'p12',
+    title: 'Pirate-ship',
+    category: '3D Design',
+    thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1795760475/Adobe_After_Effects_2026_-_E__Map5.aep___2026-11-23_21-31-59.jpeg',
+    videoUrl: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1795760475/Adobe_After_Effects_2026_-_E__Map5.aep___2026-11-23_21-31-59.mp4',
+    duration: '00:10',
+    description: 'A oceanic arena',
+    client: 'Self-Initiated',
+    year: '2024',
+    tools: [ 'After Effects'],
+    tags: ['Title Sequence', 'Raw', '3D'],
+    featured: false,
+    published: true,
+    views: '15.2k',
+    fileSize: '73 MB',
+    codec: 'DNxHR HQX',
+    fps: '25.0 fps',
+    audio: 'Mute',
+    reviewNotes: []
+  }
+  ,
   {
-    id: 'p9',
+    id: 'p13',
     title: 'Modi',
     category: 'Explainers',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1794466494/Modi.jpeg',
@@ -202,7 +287,7 @@ export const INITIAL_PROJECTS = [
   }
   ,
   {
-    id: 'p10',
+    id: 'p14',
     title: 'Indian Independence Story',
     category: '3D Design',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759105/Project4.jpeg',
@@ -223,7 +308,7 @@ export const INITIAL_PROJECTS = [
     reviewNotes: []
   },
   {
-    id: 'p11',
+    id: 'p15',
     title: 'Independence Story',
     category: '3D Design',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759285/Project7.jpeg',
@@ -245,7 +330,7 @@ export const INITIAL_PROJECTS = [
   }
   ,
   {
-    id: 'p12',
+    id: 'p16',
     title: 'Criminal Trail of BHAGAT SINGH',
     category: 'Documentary',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759286/Project3.jpeg',
@@ -267,7 +352,7 @@ export const INITIAL_PROJECTS = [
   }
   ,
   {
-    id: 'p13',
+    id: 'p17',
     title: 'Gandhi & Subhash Bose (Two side of the stuggle)',
     category: '3D Design',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759267/project5.jpeg',
@@ -289,7 +374,7 @@ export const INITIAL_PROJECTS = [
   }
   ,
   {
-    id: 'p14',
+    id: 'p18',
     title: 'Purna Swaraja',
     category: 'Documentary',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759360/PurnaSwaraja.jpeg',
@@ -311,7 +396,7 @@ export const INITIAL_PROJECTS = [
   }
   ,
   {
-    id: 'p15',
+    id: 'p19',
     title: 'Michael Jackson Intro',
     category: 'Documentary',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759359/Project13.jpeg',
@@ -333,7 +418,7 @@ export const INITIAL_PROJECTS = [
   }
   ,
   {
-    id: 'p16',
+    id: 'p20',
     title: 'Experiments',
     category: '3D Design',
     thumbnail: 'https://res.cloudinary.com/ni1ratnz/video/upload/v1793759193/Project11.jpeg',

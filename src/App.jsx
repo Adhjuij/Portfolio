@@ -1,3 +1,5 @@
+
+import emailjs from "@emailjs/browser";
 import { useState, useEffect, useMemo } from 'react';
 import { 
   ArrowUpRight, Plus, Eye, Film,  Send, Lock, 
@@ -486,7 +488,28 @@ export default function App() {
           </p>
 
           <form 
-            onSubmit={(e) => { e.preventDefault(); setFormSubmitted(true); }}
+            onSubmit={async (e) => {
+  e.preventDefault();
+
+  try {
+    await emailjs.send(
+      "service_brjm2yy",
+      "template_fwwdzdt",
+      {
+        name: contactForm.name,
+        email: contactForm.email,
+        message: contactForm.message,
+      },
+      {
+        publicKey: "MxpDJB_3qde56Uk3H",
+      }
+    );
+
+    setFormSubmitted(true);
+  } catch (error) {
+    alert("Failed to send inquiry. Please try again.");
+  }
+}}
             className="space-y-4 max-w-lg mx-auto text-left font-mono text-xs"
           >
             {formSubmitted ? (
